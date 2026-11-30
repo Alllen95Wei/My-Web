@@ -1,5 +1,21 @@
 [
   {
+    "slug": "my-discord-bot-slash",
+    "title": "Allen Bot：模組化斜線指令 Discord 機器人",
+    "summary": "以 Python 與 Pycord 重構的多功能斜線指令 Discord 機器人，整合 Holodex 直播剪輯、音效板、雙軌經驗值與 JSON 自動備份還原機制。",
+    "date": "2026-05",
+    "category": "工具與自動化",
+    "tags": ["Python", "Pycord", "Discord Bot", "yt-dlp"],
+    "status": "已完成",
+    "featured": false,
+    "cover": "./assets/images/my-discord-bot-slash/cover.svg",
+    "markdown": "./content/projects/my-discord-bot-slash.md",
+    "links": {
+      "demo": "",
+      "repo": "https://github.com/Alllen95Wei/My-Discord-Bot-Slash"
+    }
+  },
+  {
     "slug": "agents-md-portfolio",
     "title": "AGENTS.md 驅動的極簡作品集系統",
     "summary": "以 AGENTS.md 定義專案規範，結合零建置純靜態架構與內建 Markdown 解析器，讓 AI 能依循一致標準持續擴充新作品頁。",
