@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="TELBot Host Robotics Architecture Cover">
+  <defs>
+    <linearGradient id="bg-grad-telbot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0d121d"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan-telbot" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo-telbot" cx="76%" cy="72%" r="52%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-telbot" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg-grad-telbot)"/>
+  <rect width="1200" height="675" fill="url(#grid-telbot)"/>
+  <rect width="1200" height="675" fill="url(#glow-cyan-telbot)"/>
+  <rect width="1200" height="675" fill="url(#glow-indigo-telbot)"/>
+
+  <!-- Subtle outer frame -->
+  <rect x="44" y="44" width="1112" height="587" rx="16" fill="none" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top bar dots & tag -->
+  <circle cx="88" cy="84" r="5" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="108" cy="84" r="5" fill="#818cf8" opacity="0.6"/>
+  <circle cx="128" cy="84" r="5" fill="#fbbf24" opacity="0.75"/>
+  <text x="156" y="89" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5">ROBOTICS // RPI 5 HOST CONTROLLER</text>
+
+  <!-- Node 1: Operator & Vision -->
+  <g transform="translate(96, 192)">
+    <rect width="276" height="252" rx="14" fill="#0d1119" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.8"/>
+    <rect x="22" y="22" width="166" height="24" rx="12" fill="#38bdf8" fill-opacity="0.14"/>
+    <text x="34" y="39" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">OPERATOR &amp; VISION</text>
+    <text x="22" y="88" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">Web Console</text>
+    <line x1="22" y1="112" x2="254" y2="112" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="22" y="130" width="232" height="28" rx="7" fill="#131a26" stroke="#38bdf8" stroke-opacity="0.25"/>
+    <text x="36" y="149" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">FastAPI + WebHID</text>
+    <rect x="22" y="168" width="232" height="28" rx="7" fill="#131a26" stroke="#94a3b8" stroke-opacity="0.18"/>
+    <text x="36" y="187" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">/auto JSON Editor</text>
+    <rect x="22" y="206" width="232" height="28" rx="7" fill="#131a26" stroke="#94a3b8" stroke-opacity="0.18"/>
+    <text x="36" y="225" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">YOLO Target API</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M 376 318 L 452 318" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="6 6"/>
+  <polygon points="456,318 444,312 444,324" fill="#38bdf8"/>
+
+  <!-- Node 2: 50 Hz Control Core & Hardware E-Stop -->
+  <g transform="translate(464, 174)">
+    <rect width="272" height="128" rx="14" fill="#0d1119" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.6"/>
+    <text x="22" y="42" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">50 HZ CONTROL CORE</text>
+    <text x="22" y="76" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="600">PID + 3-LiDAR Pose</text>
+    <rect x="22" y="96" width="184" height="8" rx="4" fill="#818cf8" fill-opacity="0.45"/>
+
+    <rect y="158" width="272" height="128" rx="14" fill="#0d1119" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.6"/>
+    <text x="22" y="200" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">HARDWARE E-STOP</text>
+    <text x="22" y="234" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="600">libgpiod Interrupt</text>
+    <rect x="22" y="254" width="196" height="8" rx="4" fill="#fbbf24" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 740 318 L 816 318" stroke="#818cf8" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="6 6"/>
+  <polygon points="820,318 808,312 808,324" fill="#818cf8"/>
+
+  <!-- Node 3: Binary UART + Hardware Bus -->
+  <g transform="translate(828, 192)">
+    <rect width="276" height="252" rx="14" fill="#0d1119" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.8"/>
+    <rect x="22" y="22" width="168" height="24" rx="12" fill="#818cf8" fill-opacity="0.16"/>
+    <text x="34" y="39" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">BINARY UART + CRC8</text>
+    <text x="22" y="88" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700">Hardware Bus</text>
+    <line x1="22" y1="112" x2="254" y2="112" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="22" y="130" width="232" height="28" rx="7" fill="#131a26" stroke="#34d399" stroke-opacity="0.32"/>
+    <text x="36" y="149" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Pico W (Submodule)</text>
+    <rect x="22" y="168" width="232" height="28" rx="7" fill="#131a26" stroke="#818cf8" stroke-opacity="0.25"/>
+    <text x="36" y="187" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">ESP32 50Hz Sensors</text>
+    <rect x="22" y="206" width="232" height="28" rx="7" fill="#131a26" stroke="#94a3b8" stroke-opacity="0.2"/>
+    <text x="36" y="225" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">uStreamer MJPEG</text>
+  </g>
+
+  <!-- Bottom caption -->
+  <text x="96" y="564" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">05 // TELBOT HOST ARCHITECTURE</text>
+  <text x="964" y="564" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" opacity="0.85">RPI 5 // FASTAPI</text>
+</svg>
