@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allen.Lab — 個人作品展示網站</title>
+  <meta name="description" content="以 AGENTS.md 與 Markdown 驅動的極簡深色科技感個人作品展示網站。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <section id="hero-section" class="hero" aria-label="個人簡介"></section>
+
+      <section class="toolbar" aria-label="作品篩選與搜尋">
+        <div id="filter-tabs" class="filter-tabs" role="group" aria-label="分類篩選"></div>
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">/</span>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="搜尋作品標題、標籤或關鍵字..."
+            aria-label="搜尋作品"
+          >
+        </div>
+      </section>
+
+      <section id="projects-grid" class="projects-grid" aria-label="作品列表"></section>
+
+      <noscript>
+        <div class="state-box">
+          <h2>需要啟用 JavaScript</h2>
+          <p>本網站透過瀏覽器即時載入 JSON 與 Markdown 內容，請開啟 JavaScript 後重新整理頁面。</p>
+        </div>
+      </noscript>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script type="module" src="./assets/js/home.js"></script>
+</body>
+</html>

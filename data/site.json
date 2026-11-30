@@ -1,0 +1,23 @@
+{
+  "siteTitle": "Allen.Lab",
+  "logoPrefix": "//",
+  "name": "Allen",
+  "role": "AI 應用探索者 / 網頁開發學習者",
+  "statusText": "持續建構生成式 AI 與網頁實驗專案",
+  "bio": "專注於將生成式 AI 工作流與簡潔的網頁介面結合，透過規範化文件（AGENTS.md）與模組化靜態架構，打造可持續累積與擴充的個人作品實驗室。",
+  "skills": [
+    "Generative AI",
+    "AGENTS.md",
+    "Prompt Engineering",
+    "Markdown",
+    "HTML / CSS",
+    "JavaScript",
+    "Python",
+    "GitHub Pages"
+  ],
+  "links": {
+    "github": "https://github.com/Alllen95Wei",
+    "email": "mailto:allen95wei@csie.ncu.edu.tw"
+  },
+  "footerNote": "Built with AGENTS.md & Markdown · Zero-Build Static Site"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "agents-md-portfolio",
+    "title": "AGENTS.md 驅動的極簡作品集系統",
+    "summary": "以 AGENTS.md 定義專案規範，結合零建置純靜態架構與內建 Markdown 解析器，讓 AI 能依循一致標準持續擴充新作品頁。",
+    "date": "2026-11",
+    "category": "網頁開發",
+    "tags": ["AGENTS.md", "Markdown", "Vanilla JS", "GitHub Pages"],
+    "status": "已完成",
+    "featured": true,
+    "cover": "./assets/images/agents-md-portfolio/cover.svg",
+    "markdown": "./content/projects/agents-md-portfolio.md",
+    "links": {
+      "demo": "./index.html",
+      "repo": ""
+    }
+  },
+  {
+    "slug": "prompt-eval-workbench",
+    "title": "生成式 AI 提示詞對照與評測紀錄本",
+    "summary": "針對不同系統提示詞與模型輸出進行結構化對照實驗，建立可重複檢視的評測指標與版本演化紀錄。",
+    "date": "2026-10",
+    "category": "AI 應用",
+    "tags": ["Generative AI", "Prompt Engineering", "Evaluation", "JSON"],
+    "status": "進行中",
+    "featured": true,
+    "cover": "./assets/images/prompt-eval-workbench/cover.svg",
+    "markdown": "./content/projects/prompt-eval-workbench.md",
+    "links": {
+      "demo": "",
+      "repo": ""
+    }
+  },
+  {
+    "slug": "ai-paper-digest",
+    "title": "AI 技術文章與論文結構化摘要工作流",
+    "summary": "將長篇技術論文與工程部落格文章轉化為固定章節的 Markdown 知識卡片，方便日後檢索與複習。",
+    "date": "2026-09",
+    "category": "工具與自動化",
+    "tags": ["LLM Workflow", "Markdown", "Knowledge Base", "Python"],
+    "status": "實驗原型",
+    "featured": false,
+    "cover": "./assets/images/ai-paper-digest/cover.svg",
+    "markdown": "./content/projects/ai-paper-digest.md",
+    "links": {
+      "demo": "",
+      "repo": ""
+    }
+  }
+]
